@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="DataEsemkaMart">
+  <DataContextMoniker Name="/DataEsemkaMartDataContext" />
+  <nestedChildShapes>
+    <classShape Id="3374836b-535b-433a-bd12-47f219da947f" absoluteBounds="1.5, 2.25, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/DataEsemkaMartDataContext/DetailTrx" />
+      <nestedChildShapes>
+        <elementListCompartment Id="643d0b4f-e230-41a1-b649-62a39a919a7f" absoluteBounds="1.5150000000000001, 2.71, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0d94b7ba-6c25-4035-a6f2-d6043adeca2d" absoluteBounds="2, 4.875, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/DataEsemkaMartDataContext/Employee" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1dc11d31-5cb9-4e68-a248-e7d8de9a28a8" absoluteBounds="2.015, 5.335, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0f8287ae-9a5d-4296-9491-4ecd117b67b3" absoluteBounds="4.875, 3.375, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/DataEsemkaMartDataContext/HeaderTrx" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f5576207-5796-46e8-8b3d-6336fc47db0a" absoluteBounds="4.89, 3.835, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.343748 : 4.95359537760417); (5.343748 : 5.19359537760417); (4.635 : 5.19359537760417); (4.635 : 4.64549967447917); (2.5 : 4.64549967447917); (2.5 : 4.40549967447917)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataEsemkaMartDataContext/HeaderTrx/HeaderTrx_DetailTrx" />
+      <nodes>
+        <classShapeMoniker Id="0f8287ae-9a5d-4296-9491-4ecd117b67b3" />
+        <classShapeMoniker Id="3374836b-535b-433a-bd12-47f219da947f" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4 : 5.99204802604167); (5.875 : 5.99204802604167); (5.875 : 4.95359537760417)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataEsemkaMartDataContext/Employee/Employee_HeaderTrx" />
+      <nodes>
+        <classShapeMoniker Id="0d94b7ba-6c25-4035-a6f2-d6043adeca2d" />
+        <classShapeMoniker Id="0f8287ae-9a5d-4296-9491-4ecd117b67b3" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="d21fdfbf-c609-476c-88f8-04bd4921af31" absoluteBounds="3.75, 2.625, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/DataEsemkaMartDataContext/Member" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5deff259-8c89-4bd1-908b-dea9310816e4" absoluteBounds="3.765, 3.085, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(3.75 : 3.51044840494792); (3.5 : 3.51044840494792); (3.5 : 4.16429768880208); (4.875 : 4.16429768880208)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/DataEsemkaMartDataContext/Member/Member_HeaderTrx" />
+      <nodes>
+        <classShapeMoniker Id="d21fdfbf-c609-476c-88f8-04bd4921af31" />
+        <classShapeMoniker Id="0f8287ae-9a5d-4296-9491-4ecd117b67b3" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="70a501c2-584f-41d6-8b15-7d41a2ffdbad" absoluteBounds="4.375, 1.625, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/DataEsemkaMartDataContext/Produk" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a876f2c3-dd67-4d5a-b1f1-b8e4139c5798" absoluteBounds="4.39, 2.085, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(4.375 : 1.71875); (1.84375 : 1.71875); (1.84375 : 2.25)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataEsemkaMartDataContext/Produk/Produk_DetailTrx" />
+      <nodes>
+        <classShapeMoniker Id="70a501c2-584f-41d6-8b15-7d41a2ffdbad" />
+        <classShapeMoniker Id="3374836b-535b-433a-bd12-47f219da947f" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="b24bc311-d43d-4535-ac1d-e17136512ebe" absoluteBounds="2.25, 1.875, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/DataEsemkaMartDataContext/Promo" />
+      <nestedChildShapes>
+        <elementListCompartment Id="001edc93-fa7a-406d-90d9-aa5a7fb34fb9" absoluteBounds="2.265, 2.335, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.25 : 2.95274983723958); (1.25 : 2.95274983723958); (1.25 : 3.32774983723958); (1.5 : 3.32774983723958)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/DataEsemkaMartDataContext/Promo/Promo_DetailTrx" />
+      <nodes>
+        <classShapeMoniker Id="b24bc311-d43d-4535-ac1d-e17136512ebe" />
+        <classShapeMoniker Id="3374836b-535b-433a-bd12-47f219da947f" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.375 : 2.21875); (4.25 : 2.21875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataEsemkaMartDataContext/Produk/Produk_Promo" />
+      <nodes>
+        <classShapeMoniker Id="70a501c2-584f-41d6-8b15-7d41a2ffdbad" />
+        <classShapeMoniker Id="b24bc311-d43d-4535-ac1d-e17136512ebe" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
