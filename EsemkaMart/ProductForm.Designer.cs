@@ -54,6 +54,7 @@
             this.dgvData.RowTemplate.Height = 28;
             this.dgvData.Size = new System.Drawing.Size(771, 212);
             this.dgvData.TabIndex = 34;
+        
             // 
             // btnChoose
             // 

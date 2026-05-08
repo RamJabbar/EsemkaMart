@@ -46,5 +46,12 @@ namespace EsemkaMart
             f.Show();
             f.MdiParent = this;
         }
+
+        private void transactionToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            var f = new TransactionForm();
+            f.Show();
+            f.MdiParent = this;
+        }
     }
 }

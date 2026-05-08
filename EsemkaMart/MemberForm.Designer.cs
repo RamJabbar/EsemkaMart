@@ -109,6 +109,7 @@
             this.tbMemberId.Name = "tbMemberId";
             this.tbMemberId.Size = new System.Drawing.Size(224, 26);
             this.tbMemberId.TabIndex = 6;
+
             // 
             // tbEmail
             // 

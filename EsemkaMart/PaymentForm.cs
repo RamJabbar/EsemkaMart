@@ -12,11 +12,23 @@ namespace EsemkaMart
 {
     public partial class PaymentForm : Form
     {
+
+        DataEsemkaMartDataContext db = new DataEsemkaMartDataContext();
         public PaymentForm()
         {
             InitializeComponent();
         }
 
-   
+        private void PaymentForm_Load(object sender, EventArgs e)
+        {
+         
+
+        }
+
+        private void btnPay_Click(object sender, EventArgs e)
+        {
+            StrukForm f = new StrukForm();
+            f.ShowDialog();
+        }
     }
 }

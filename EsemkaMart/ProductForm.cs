@@ -29,14 +29,15 @@ namespace EsemkaMart
 
         void showData()
         {
-            dgvData.Columns.Clear();
-            dgvData.DataSource = db.Produks.Select(x => new
+            var query = db.Produks.Where(x => x.ProdukId.Contains(tbSearch.Text) || x.Name.Contains(tbSearch.Text)).Select(x => new
             {
                 x.ProdukId,
                 x.Name,
                 x.Specification,
                 x.SellPrice
             }).ToList();
+
+            dgvData.DataSource = query;
 
         }
 
@@ -51,14 +52,15 @@ namespace EsemkaMart
             {
 
                 ProdukId = dgvData.CurrentRow.Cells["ProdukId"].Value.ToString();
- 
-
                 this.Close();
+
             }
             else
             {
                 MessageBox.Show("please choose the product");
             }
         }
+
+        
     }
 }

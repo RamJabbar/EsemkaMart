@@ -38,7 +38,7 @@
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
+            this.lblSubTotal = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.SuspendLayout();
@@ -74,6 +74,7 @@
             this.btnPay.TabIndex = 51;
             this.btnPay.Text = "Pay";
             this.btnPay.UseVisualStyleBackColor = true;
+            this.btnPay.Click += new System.EventHandler(this.btnPay_Click);
             // 
             // rbCard
             // 
@@ -133,14 +134,14 @@
             this.label3.TabIndex = 57;
             this.label3.Text = "Discount";
             // 
-            // label4
+            // lblSubTotal
             // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(121, 157);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(77, 20);
-            this.label4.TabIndex = 58;
-            this.label4.Text = "Sub Total";
+            this.lblSubTotal.AutoSize = true;
+            this.lblSubTotal.Location = new System.Drawing.Point(121, 157);
+            this.lblSubTotal.Name = "lblSubTotal";
+            this.lblSubTotal.Size = new System.Drawing.Size(77, 20);
+            this.lblSubTotal.TabIndex = 58;
+            this.lblSubTotal.Text = "Sub Total";
             // 
             // label5
             // 
@@ -167,7 +168,7 @@
             this.ClientSize = new System.Drawing.Size(800, 571);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.label5);
-            this.Controls.Add(this.label4);
+            this.Controls.Add(this.lblSubTotal);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
@@ -180,6 +181,7 @@
             this.Controls.Add(this.tbCardNum);
             this.Name = "PaymentForm";
             this.Text = "PaymentForm";
+            this.Load += new System.EventHandler(this.PaymentForm_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -197,7 +199,7 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label lblSubTotal;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label7;
     }
